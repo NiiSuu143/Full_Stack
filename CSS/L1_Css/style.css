@@ -19,3 +19,35 @@ h1, h3 {
     background-color: goldenrod;
     color: white;
 }
+
+/* descendant selector -> to select all the anchor of paragraph */
+p a {
+    color: blueviolet;
+}
+
+/* Adjacent Sibling Combinator -> immediate one in same level of heirarchy */
+p + h3 {
+    text-decoration: underline;
+}
+
+.upvote + button {
+    background-color: yellowgreen;
+}
+
+/* Chile Combinator -> direct child (only one) */
+div > input {
+    background-color: rgb(183, 163, 156);
+}
+
+/* Attribute selector */
+input[type="text"] {
+    color: green;
+}
+
+input[type="password"] {
+    color: red;
+}
+
+input[type] {
+    background-color: ghostwhite;
+}
